@@ -11,6 +11,19 @@
     box-sizing: border-box;
 }
 
+a {
+    color: var(--bold_color);
+    text-decoration: none;
+}
+
+a:visited {
+    color: var(--bold_color);
+}
+
+a:hover span {
+    font-weight: bold;
+}
+
 body {
     margin: 0;
     font:
@@ -70,10 +83,6 @@ header .intro p {
     color: var(--secondary_text_color);
 }
 
-header .intro a {
-    color: var(--secondary_text_color);
-}
-
 /* Section navigation bar */
 header nav.menu {
     grid-column: 1 / -1; /* Cover both columns */
@@ -85,15 +94,6 @@ header nav.menu {
     border-bottom: 0.1rem solid var(--border_color);
     padding: 0.75rem 0;
     margin-top: 1rem;
-}
-
-nav.menu a {
-    color: var(--secondary_text_color);
-    text-decoration: none;
-}
-
-nav.menu a:hover {
-    color: var(--bold_color);
 }
 
 h2 {
