@@ -46,6 +46,16 @@
                     <a href="#teaching"><span>Teaching</span></a>
                     <a href="#skills"><span>Skills</span></a>
                     <a href="#contact"><span>Contact</span></a>
+                    <span class="theme-toggle">
+                        <span>Toggle color theme</span>
+                        <button
+                            id="theme-toggle"
+                            type="button"
+                            role="switch"
+                            aria-checked="false"
+                            aria-label="Toggle color theme"
+                        ></button>
+                    </span>
                 </nav>
             </header>
 
@@ -305,5 +315,25 @@
                 </ul>
             </aside>
         </div>
+        <script>
+            const root = document.documentElement;
+            const btn = document.getElementById("theme-toggle");
+            const saved = localStorage.getItem("theme");
+            if (saved) root.dataset.theme = saved;
+            else if (matchMedia("(prefers-color-scheme: dark)").matches)
+                root.dataset.theme = "dark";
+            const sync = () =>
+                btn.setAttribute(
+                    "aria-checked",
+                    root.dataset.theme === "dark"
+                );
+            sync();
+            btn.onclick = () => {
+                const next = root.dataset.theme === "dark" ? "light" : "dark";
+                root.dataset.theme = next;
+                localStorage.setItem("theme", next);
+                sync();
+            };
+        </script>
     </body>
 </html>

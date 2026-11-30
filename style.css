@@ -3,7 +3,66 @@
     --secondary_text_color: #555;
     --border_color: #d9d9d9;
     --bold_color: #661959;
+    --link_color: #90317d;
     --bg_color: #fff;
+}
+
+/* Night mode colors */
+html[data-theme="dark"] {
+    color-scheme: dark;
+    --main_text_color: #ffffff;
+    --secondary_text_color: #e8e8e8;
+    --border_color: #444;
+    --bold_color: #c178ef;
+    --link_color: #dfbef6;
+    --bg_color: #121212;
+}
+
+/* Night/Light mode switch hardcoded into the top-right corner */
+.theme-toggle {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--main_text_color);
+}
+
+#theme-toggle {
+    position: relative;
+    width: 2rem;
+    height: 1.2rem;
+    padding: 0;
+    background: var(--bg_color);
+    border: 0.1rem solid var(--border_color);
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+#theme-toggle::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0.1rem;
+    width: 0.8rem;
+    height: 0.8rem;
+    transform: translateY(-50%);
+    border-radius: 50%;
+    background: var(--bold_color);
+    transition: left 0.15s;
+}
+
+html[data-theme="dark"] #theme-toggle {
+    background: var(--bold_color);
+    border-color: var(--bold_color);
+}
+
+html[data-theme="dark"] #theme-toggle::after {
+    left: calc(100% - 0.9rem);
+    background: var(--bg_color);
 }
 
 /* Base */
@@ -12,12 +71,8 @@
 }
 
 a {
-    color: var(--bold_color);
+    color: var(--link_color);
     text-decoration: none;
-}
-
-a:visited {
-    color: var(--bold_color);
 }
 
 a:hover span {
@@ -85,7 +140,6 @@ header .intro p {
 
 /* Section navigation bar */
 header nav.menu {
-    grid-column: 1 / -1; /* Cover both columns */
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
