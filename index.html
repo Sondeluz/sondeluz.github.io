@@ -166,15 +166,16 @@
                     </h3>
                     <p class="extra_details">
                         <span>
-                            <b>Samuel García Vázquez</b>, Victor Dudarev,
-                            Alfred Ludwig, Markus Stricker and Maribel
-                            Acosta
+                            <b>Samuel García Vázquez</b>, Victor Dudarev, Alfred
+                            Ludwig, Markus Stricker and Maribel Acosta
                         </span>
                     </p>
                     <p class="extra_details">
                         <span>
                             DOI:
-                            <a href="https://doi.org/10.1007/978-3-032-42029-9_15">
+                            <a
+                                href="https://doi.org/10.1007/978-3-032-42029-9_15"
+                            >
                                 <span>10.1007/978-3-032-42029-9_15</span>
                             </a>
                         </span>
@@ -218,14 +219,15 @@
                     <p class="extra_details">
                         <span>
                             <b>Samuel García Vázquez</b>, Lorenzo Bertolini,
-                            Mario Ceresa, Sergio Consoli and Maribel
-                            Acosta
+                            Mario Ceresa, Sergio Consoli and Maribel Acosta
                         </span>
                     </p>
                     <p class="extra_details">
                         <span>
                             DOI:
-                            <a href="https://doi.org/10.1007/978-3-032-21480-5_17">
+                            <a
+                                href="https://doi.org/10.1007/978-3-032-21480-5_17"
+                            >
                                 <span>10.1007/978-3-032-21480-5_17 </span>
                             </a>
                         </span>
@@ -241,11 +243,16 @@
                         Enable Semantic Search
                     </h3>
                     <p class="extra_details">
-                        <span><b>Samuel García Vázquez</b> and Carlos Bobed</span>
+                        <span
+                            ><b>Samuel García Vázquez</b> and Carlos Bobed</span
+                        >
                     </p>
                     <p class="extra_details">
-                        <span>DOI:
-                            <a href="https://doi.org/10.1007/978-3-031-94575-5_12">
+                        <span
+                            >DOI:
+                            <a
+                                href="https://doi.org/10.1007/978-3-031-94575-5_12"
+                            >
                                 <span>10.1007/978-3-031-94575-5_12</span>
                             </a>
                         </span>
@@ -283,7 +290,9 @@
                         </a>
                     </li>
                     <li>
-                        <a href="https://www.linkedin.com/in/samuel-garc%C3%ADa-v%C3%A1zquez-82a732149/">
+                        <a
+                            href="https://www.linkedin.com/in/samuel-garc%C3%ADa-v%C3%A1zquez-82a732149/"
+                        >
                             <span>LinkedIn</span>
                         </a>
                     </li>
@@ -310,7 +319,7 @@
                 <h2>Languages</h2>
                 <ul>
                     <li>Spanish (Native)</li>
-                    <li>English (C1)</li>
+                    <li>English (C2)</li>
                     <li>German (B1)</li>
                 </ul>
             </aside>
@@ -323,10 +332,7 @@
             else if (matchMedia("(prefers-color-scheme: dark)").matches)
                 root.dataset.theme = "dark";
             const sync = () =>
-                btn.setAttribute(
-                    "aria-checked",
-                    root.dataset.theme === "dark"
-                );
+                btn.setAttribute("aria-checked", root.dataset.theme === "dark");
             sync();
             btn.onclick = () => {
                 const next = root.dataset.theme === "dark" ? "light" : "dark";
