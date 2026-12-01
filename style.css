@@ -5,6 +5,7 @@
     --bold_color: #661959;
     --link_color: #90317d;
     --bg_color: #fff;
+    --award_color: forestgreen;
 }
 
 /* Night mode colors */
@@ -16,6 +17,7 @@ html[data-theme="dark"] {
     --bold_color: #c178ef;
     --link_color: #dfbef6;
     --bg_color: #121212;
+    --award_color: #6ede8a;
 }
 
 /* Night/Light mode switch hardcoded into the top-right corner */
@@ -191,6 +193,18 @@ section .extra_details {
 
 section p {
     margin: 0.35rem 0 0;
+}
+
+/* Award highlight, e.g. best paper nominations */
+section p.award {
+    color: var(--award_color);
+    font-size: 0.9rem;
+    font-style: italic;
+    font-weight: bold;
+}
+
+section p.award::before {
+    content: "★ ";
 }
 
 aside ul {
